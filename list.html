@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Lists Demonstration</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #333;
+    }
+
+    header {
+      background: #17365D;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 15px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      color: #17365D;
+      margin-top: 0;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    ul, ol {
+      padding-left: 25px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    dt {
+      font-weight: bold;
+      color: #0f172a;
+      margin-top: 12px;
+    }
+
+    dd {
+      margin-left: 20px;
+      margin-bottom: 8px;
+    }
+
+    .note {
+      background: #e0f2fe;
+      border-left: 4px solid #0284c7;
+      padding: 10px 15px;
+      margin-top: 15px;
+      border-radius: 4px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #17365D;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML Lists Demonstration</h1>
+    <p>Demonstration of Ordered, Unordered, Description, and Nested Lists</p>
+  </header>
+
+  <div class="container">
+    <!-- Ordered List -->
+    <div class="card" id="ordered">
+      <h2>Ordered List</h2>
+      <p>Used for items that follow a specific sequence:</p>
+      <ol type="A">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Node.js</li>
+      </ol>
+    </div>
+
+    <!-- Unordered List -->
+    <div class="card" id="unordered">
+      <h2>Unordered List</h2>
+      <p>Used for items where the order does not matter:</p>
+      <ul type="square">
+        <li>Chrome</li>
+        <li>Firefox</li>
+        <li>Edge</li>
+        <li>Safari</li>
+      </ul>
+    </div>
+
+    <!-- Description List -->
+    <div class="card" id="definition">
+      <h2>Description List</h2>
+      <p>Important Web Technology Terms:</p>
+      <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language is used to create the structure of web pages.</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets is used to design and style web pages.</dd>
+
+        <dt>JavaScript</dt>
+        <dd>JavaScript is used to add interactivity to web pages.</dd>
+      </dl>
+    </div>
+
+    <!-- Nested List -->
+    <div class="card" id="nested">
+      <h2>Nested List</h2>
+      <p>A list placed inside another list:</p>
+      <ul>
+        <li>Frontend Development
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </li>
+        <li>Database
+          <ul>
+            <li>MySQL</li>
+            <li>MongoDB</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>BCA Web Tech Lab | HTML Lists</p>
+  </footer>
+</body>
+</html>
